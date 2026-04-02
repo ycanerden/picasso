@@ -1,0 +1,4 @@
+interface:
+  display_name: "Picasso Skill"
+  short_description: "Hardline repo simplification review"
+  default_prompt: "Use $picasso-skill to find the core product, cut feature creep, and produce a decision-complete simplification plan."
